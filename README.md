@@ -22,9 +22,9 @@ The goal is to reduce manual work, minimize order errors, and simplify bakery op
 - **Google Sheets Integration:** Automatically stores approved orders.
 - **Automated Baking Summary:** Calculates the total quantity of each cookie flavour required for the following day.
 - **The order processing workflow** 
-- <img width="1647" height="636" alt="image" src="https://github.com/user-attachments/assets/5fcf4a47-26f6-4245-b70e-7ce6e58c384e" />
+ <img width="1647" height="636" alt="image" src="https://github.com/user-attachments/assets/5fcf4a47-26f6-4245-b70e-7ce6e58c384e" />
 - **The baking summary workflow**
-- <img width="1211" height="463" alt="image" src="https://github.com/user-attachments/assets/c9a9e405-28b8-4e58-8e34-c7f188a13c5b" />
+ <img width="1211" height="463" alt="image" src="https://github.com/user-attachments/assets/c9a9e405-28b8-4e58-8e34-c7f188a13c5b" />
 
 
 
